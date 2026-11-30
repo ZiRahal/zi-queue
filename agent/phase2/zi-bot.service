@@ -1,0 +1,19 @@
+[Unit]
+Description=Zi Telegram bot (CPU chat side)
+After=network-online.target time-sync.target
+Wants=network-online.target
+[Service]
+User=zibot
+Group=zibot
+WorkingDirectory=/opt/zibot/current
+EnvironmentFile=/etc/rahal-agent/zibot.env
+Environment=HOME=/var/lib/zibot
+ExecStart=/opt/zibot/venv/bin/python /opt/zibot/current/run_bot.py
+Restart=on-failure
+RestartSec=20
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/zibot
+# not enabled at boot: only a signed start command (or the user) starts it

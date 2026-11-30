@@ -101,7 +101,11 @@ def do_update(sha):
         dest = fetch(sha)
     except Exception as e:
         return {"ok": False, "error": "fetch_failed", "detail": type(e).__name__}
+    was_active = is_active()
     point(dest)
+    if not was_active:
+        # never start the bot as a side effect of an update; only a signed start does that
+        return {"ok": True, "sha": sha, "started": False}
     sysctl("restart", UNIT)
     if healthy():
         return {"ok": True, "sha": sha}
@@ -119,6 +123,7 @@ def handle(req):
         if current_sha() is None:
             return {"ok": False, "error": "no_release_installed"}
         sysctl("start", UNIT)
+        time.sleep(6)   # a crash at startup (missing env, bad code) must not look like success
         return {"ok": is_active(), "active": is_active(), "sha": current_sha()}
     if a == "stop":
         sysctl("stop", UNIT)

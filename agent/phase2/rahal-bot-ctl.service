@@ -1,0 +1,5 @@
+[Unit]
+Description=Rahal bot control helper (start/stop/update zi-bot)
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /usr/local/sbin/rahal-bot-ctl

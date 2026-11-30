@@ -1,0 +1,53 @@
+{"t": "2026-11-29 09:18:26Z", "ev": "dorgham_profile", "tracks": 0, "new": 0}
+{"t": "2026-11-29 09:18:26Z", "ev": "reply", "chat": 7835590874, "text": "القائمة. كل حاجة البوت بيعملها بضغطة من هنا.", "buttons": ["🎵 تراك جديد", "📚 المكتبة", "🌐 لينكات السوشيال", "⚙️ حاجات تانية", "🎛 الستوديو (الويب)"]}
+{"t": "2026-11-29 09:18:27Z", "ev": "in", "chat": 7835590874, "kind": "text", "text": "/start", "step": "-", "ask": false}
+{"t": "2026-11-29 09:18:27Z", "ev": "in", "chat": 7835590874, "kind": "text", "text": "/menu", "step": "-", "ask": false}
+{"t": "2026-11-29 09:18:27Z", "ev": "reply", "chat": 7835590874, "text": "القائمة. كل حاجة البوت بيعملها بضغطة من هنا.", "buttons": ["🎵 تراك جديد", "📚 المكتبة", "🌐 لينكات السوشيال", "⚙️ حاجات تانية", "🎛 الستوديو (الويب)"]}
+{"t": "2026-11-29 09:18:27Z", "ev": "in", "chat": 7835590874, "kind": "text", "text": "/menu", "step": "-", "ask": false}
+{"t": "2026-11-29 09:18:27Z", "ev": "reply", "chat": 7835590874, "text": "القائمة. كل حاجة البوت بيعملها بضغطة من هنا.", "buttons": ["🎵 تراك جديد", "📚 المكتبة", "🌐 لينكات السوشيال", "⚙️ حاجات تانية", "🎛 الستوديو (الويب)"]}
+{"t": "2026-11-29 09:18:27Z", "ev": "in", "chat": 7835590874, "kind": "text", "text": "/start", "step": "-", "ask": false}
+{"t": "2026-11-29 11:25:30Z", "ev": "dorgham_profile", "tracks": 0, "new": 0}
+{"t": "2026-11-29 12:17:55Z", "ev": "reply", "chat": 7835590874, "text": "المكتبة فاضية لسه. دوس تراك جديد وهتلاقي كل حاجة هنا.", "buttons": []}
+{"t": "2026-11-29 12:18:07Z", "ev": "reply", "chat": 7835590874, "text": "حاجات تانية:", "buttons": ["📊 الحالة", "🛠 تشخيص", "🤖 المساعد", "❓ مساعدة", "🧬 الدرغام", "☰ القائمة"]}
+{"t": "2026-11-29 12:18:09Z", "ev": "reply", "chat": 7835590874, "text": "مجموعة التدريب (mr-dorgham): 0 ملف، 0.0 MB\nبصوت 0 | موسيقى بس 0 | من غير تصنيف 0 | بكلمات 0\nالفولدر: /kaggle/working/Zi_Music/dataset/mr-dorgham\nابعت ملفات صوت أو كلمات .txt في أي وقت. البوت مبيقدرش ي", "buttons": []}
+{"t": "2026-11-29 12:18:32Z", "ev": "reply", "chat": 7835590874, "text": "مجموعة التدريب (mr-dorgham): 0 ملف، 0.0 MB\nبصوت 0 | موسيقى بس 0 | من غير تصنيف 0 | بكلمات 0\nالفولدر: /kaggle/working/Zi_Music/dataset/mr-dorgham\nابعت ملفات صوت أو كلمات .txt في أي وقت. البوت مبيقدرش ي", "buttons": []}
+{"t": "2026-11-29 12:18:41Z", "ev": "reply", "chat": 7835590874, "text": "تراك جديد. اكتب البرومبت بنفسك، أو سيبني أكتبه على ستايل مكتبة مستر درغام من فكرة قصيرة.\n🤖 محتاج حاجة؟ اكتب سؤالك هنا في أي وقت، أو دوس اسألني.", "buttons": ["✍️ بروموبت من عندي", "🎧 ارفع تراك/MP3 كمرجع", "✨ الذكاء يكتبه", "Mr Dorgham Style"]}
+{"t": "2026-11-29 12:18:48Z", "ev": "reply", "chat": 7835590874, "text": "موديل مستر درغام لسه بيتدرب. لحد ما يخلص البرومبتات بتتكتب على ستايل المكتبة، وأول ما يخلص الزرار ده بيشغّله.", "buttons": []}
+{"t": "2026-11-29 12:20:00Z", "ev": "reply", "chat": 7835590874, "text": "بوت Zi Music Studio - اعمل تراكات من الشات.\nدوس Menu في الركن، وبعدين Menu: كل حاجة بتوصلك في الشات كأزرار، والاستوديو كمان.\n/menu - كل حاجة كأزرار (ابدأ من هنا)\n/end - اقفل شات المساعد\n/track - بناء ", "buttons": ["☰ القائمة"]}
+{"t": "2026-11-29 12:20:08Z", "ev": "reply", "chat": 7835590874, "text": "القائمة. كل حاجة البوت بيعملها بضغطة من هنا.", "buttons": ["🎵 تراك جديد", "📚 المكتبة", "🌐 لينكات السوشيال", "⚙️ حاجات تانية", "🎛 الستوديو (الويب)"]}
+{"t": "2026-11-29 12:20:09Z", "ev": "in", "chat": 7835590874, "kind": "text", "text": "/train", "step": "mode", "ask": false}
+{"t": "2026-11-29 12:20:09Z", "ev": "reply", "chat": 7835590874, "text": "فولدر مستر درغام فاضي. ابعت التراكات الأول وبعدين /train.", "buttons": []}
+{"t": "2026-11-29 12:20:18Z", "ev": "in", "chat": 7835590874, "kind": "text", "text": "/train", "step": "mode", "ask": false}
+{"t": "2026-11-29 12:20:18Z", "ev": "reply", "chat": 7835590874, "text": "فولدر مستر درغام فاضي. ابعت التراكات الأول وبعدين /train.", "buttons": []}
+{"t": "2026-11-29 13:11:41Z", "ev": "dorgham_profile", "tracks": 0, "new": 0}
+{"t": "2026-11-29 15:22:07Z", "ev": "dorgham_profile", "tracks": 0, "new": 0}
+{"t": "2026-11-29 15:26:21Z", "ev": "reply", "chat": 7835590874, "text": "الجلسة دي انتهت. /track بيبدأ تراك جديد.", "buttons": []}
+{"t": "2026-11-29 15:26:38Z", "ev": "reply", "chat": 7835590874, "text": "القائمة. كل حاجة البوت بيعملها بضغطة من هنا.", "buttons": ["🎵 تراك جديد", "📚 المكتبة", "🌐 لينكات السوشيال", "⚙️ حاجات تانية", "🎛 الستوديو (الويب)"]}
+{"t": "2026-11-29 15:26:39Z", "ev": "in", "chat": 7835590874, "kind": "text", "text": "/track", "step": "-", "ask": false}
+{"t": "2026-11-29 15:26:39Z", "ev": "reply", "chat": 7835590874, "text": "تراك جديد. اكتب البرومبت بنفسك، أو سيبني أكتبه على ستايل مكتبة مستر درغام من فكرة قصيرة.\n🤖 محتاج حاجة؟ اكتب سؤالك هنا في أي وقت، أو دوس اسألني.", "buttons": ["✍️ بروموبت من عندي", "🎧 ارفع تراك/MP3 كمرجع", "✨ الذكاء يكتبه", "Mr Dorgham Style"]}
+{"t": "2026-11-29 15:26:45Z", "ev": "in", "chat": 7835590874, "kind": "text", "text": "هعمل: melodic techno، موسيقى بس، 5:30 دقيقة، 125 BPM، مقام G minor. تمام؟\n\nالبرومبت: 125 BPM melodic techno, melancholic, cinematic, late-night, G minor, soft kick, deep rolling bass, evolving arps, emotive pads, long atmospheric intro, distant reverb vocal chops. Instrumental, no vocals. Structure ", "step": "mode", "ask": false}
+{"t": "2026-11-29 15:26:54Z", "ev": "reply", "chat": 7835590874, "text": "ابعت البرومبت في رسالة واحدة. كل اللي محتاجه التراك يتكتب فيها: BPM، المقام، الصوت، الهيكل.\nأي اسم مغني أو تراك حقيقي بيتشال، وبوريك بالظبط إيه اللي اتشال وليه - والباقي زي ما كتبته.\nولو عايز مرجع للس", "buttons": []}
+{"t": "2026-11-29 15:27:00Z", "ev": "in", "chat": 7835590874, "kind": "text", "text": "هعمل: melodic techno، موسيقى بس، 5:30 دقيقة، 125 BPM، مقام G minor. تمام؟\n\nالبرومبت: 125 BPM melodic techno, melancholic, cinematic, late-night, G minor, soft kick, deep rolling bass, evolving arps, emotive pads, long atmospheric intro, distant reverb vocal chops. Instrumental, no vocals. Structure ", "step": "own_prompt", "ask": false}
+{"t": "2026-11-29 15:27:00Z", "ev": "reply", "chat": 7835590874, "text": "فهمتها كده بالإنجليزي: : melodic techno 5:30 125 BPM G minor. : 125 BPM melodic techno, melancholic, cinematic, late-night, G minor, soft kick, deep rolling bass, evolving arps, emotive pads, long atm", "buttons": []}
+{"t": "2026-11-29 15:27:00Z", "ev": "reply", "chat": 7835590874, "text": "✅ البرومبت زي ما هو، مفيش حاجة اتشالت.\n✅ Nothing removed - the prompt is your words as they are.", "buttons": []}
+{"t": "2026-11-29 15:27:01Z", "ev": "reply", "chat": 7835590874, "text": "هعمل: melodic techno، موسيقى بس، 5:30 دقيقة، 125 BPM، مقام G minor. تمام؟\n\nالبرومبت: melodic techno 5:30 125 BPM G minor.: 125 BPM melodic techno, melancholic, cinematic, late-night, G minor, soft kic", "buttons": ["▶️ ولّد", "🤖 اسألني"]}
+{"t": "2026-11-29 15:27:03Z", "ev": "reply", "chat": 7835590874, "text": "اتحط في الطابور: melodic techno (330 ثانية، standard).", "buttons": []}
+{"t": "2026-11-29 15:27:03Z", "ev": "reply", "chat": 7835590874, "text": "بيتعمل دلوقتي: melodic techno (330 ثانية، standard). التراك عالي الجودة بياخد من ١٠ لـ ٢٥ دقيقة على الجهاز المجاني - هبعتهولك هنا أول ما يخلص.", "buttons": []}
+{"t": "2026-11-29 15:27:03Z", "ev": "reference", "ok": false, "why": "engine patch .57 not installed"}
+{"t": "2026-11-29 15:27:03Z", "ev": "reply", "chat": 7835590874, "text": "الريفرنس الصوتي مش متركب على الجهاز لسه (محتاج تحديث صغير)، فهعمل التراك من البرومبت بس.", "buttons": []}
+{"t": "2026-11-29 15:27:15Z", "ev": "in", "chat": 7835590874, "kind": "text", "text": "تمام", "step": "-", "ask": false}
+{"t": "2026-11-29 15:28:04Z", "ev": "reply", "chat": 7835590874, "text": "تمام، إيه اللي محتاجه دلوقتي؟", "buttons": []}
+{"t": "2026-11-29 15:28:05Z", "ev": "in", "chat": 7835590874, "kind": "text", "text": "مستني", "step": "-", "ask": false}
+{"t": "2026-11-29 15:28:06Z", "ev": "reply", "chat": 7835590874, "text": "الموديل لسه مش متدرب، ومحتاج حوالي ٥٠ تراك علشان يبدأ يتدرب كويس. لحد دلوقتي مفيش تراكات محفوظة ولا في طابور. النشر متوصل على تليجرام.", "buttons": []}
+{"t": "2026-11-29 15:28:27Z", "ev": "reply", "chat": 7835590874, "text": "الجلسة دي انتهت. /track بيبدأ تراك جديد.", "buttons": []}
+{"t": "2026-11-29 15:28:45Z", "ev": "in", "chat": 7835590874, "kind": "voice", "text": "مين التراك اللي انت بتعمله دلوقتي؟", "step": "-", "ask": false}
+{"t": "2026-11-29 15:28:45Z", "ev": "reply", "chat": 7835590874, "text": "مش شايف أي تراك شغال دلوقتي.", "buttons": []}
+{"t": "2026-11-29 15:28:58Z", "ev": "in", "chat": 7835590874, "kind": "voice", "text": "هل تقوم بعمل مكسي لأي مكسيكة دلوقتي؟", "step": "-", "ask": false}
+{"t": "2026-11-29 15:28:59Z", "ev": "reply", "chat": 7835590874, "text": "لأ، مفيش أي مكسي شغال دلوقتي.", "buttons": []}
+{"t": "2026-11-29 15:32:04Z", "ev": "reply", "chat": 7835590874, "text": "لسه بيتعمل melodic techno: عدّى 5 دقيقة. شغال لوحده، مش محتاج تبعت حاجة.", "buttons": []}
+{"t": "2026-11-29 15:33:48Z", "ev": "engine_used", "used": {}, "spec_model": null, "idea": "melodic techno 5:30 125 BPM G minor.: 125 BPM melodic techno, melancholic, cinematic, late-night, G minor, soft kick, deep rolling bass, evolving arps, emotive pads, long atmospheric intro, distant reverb vocal chops. Instrumental, no vocals. Structure in bars: intro 24, build 24, drop 28, breakdown", "genre": "melodic techno", "seconds": 330, "bpm": 125, "key": "G minor", "quality": "standard"}
+{"t": "2026-11-29 15:43:07Z", "ev": "reply", "chat": 7835590874, "text": "اتحفظ على درايف: <redacted> (WAV/FLAC/MP3 والغلاف والكلمات والمعلومات).\n🤖 محتاج حاجة؟ اكتب سؤالك هنا في أي وقت، أو دوس اسألني.", "buttons": ["🤖 اسألني", "🎵 تراك تاني"]}
+{"t": "2026-11-29 15:43:08Z", "ev": "reply", "chat": 7835590874, "text": "melodic techno Track 1532 جاهز. اسمعه، ولو هو ده دوس ⭐ وأطلعلك الغلاف والفيديو والنشر.", "buttons": ["⭐ ده التراك المطلوب", "🎛 عدّل وولّد تاني", "🎵 تراك تاني", "🎨 Visual Pack"]}
+{"t": "2026-11-29 15:44:00Z", "ev": "dorgham_profile", "tracks": 0, "new": 0}
+{"t": "2026-11-29 16:25:57Z", "ev": "dorgham_profile", "tracks": 0, "new": 0}
+{"t": "2026-11-30 04:42:34Z", "ev": "dorgham_profile", "tracks": 0, "new": 0}

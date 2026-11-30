@@ -1,0 +1,7 @@
+[Unit]
+Description=Watch for bot control requests from the rahal agent
+[Path]
+DirectoryNotEmpty=/var/lib/rahalagent/rahal-agent/req/in
+Unit=rahal-bot-ctl.service
+[Install]
+WantedBy=multi-user.target
